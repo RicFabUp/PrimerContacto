@@ -30,7 +30,7 @@ public class ProductoController {
 
     public List<Producto>PRODUCTO = List.of(
             new Producto("P001", "Teclado", 100),
-            new Producto("P002", "Monitor", 150),
+            new Producto("P002", "Monitor", 175),
             new Producto("P003", "Mouse", 25)
     );
 
